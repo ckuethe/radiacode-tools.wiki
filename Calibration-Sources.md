@@ -1,3 +1,5 @@
+Screenshots illustrating the sample spectra, without cluttering up the calibration page. 
+
 ### Am-241
 Source: ionization-type smoke detector
 
